@@ -3,15 +3,15 @@
 	"id": "screenshot-backup",
 	"version": "${version}",
 	"name": "Screenshot Backup",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Allows you to make a zip backup of your screenshots folder.",
 	"authors": [
-		"Me!"
+		"jimbob36047"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/screenshot-backup/icon.png",
 	"environment": "*",
 	"entrypoints": {

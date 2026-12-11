@@ -14,15 +14,15 @@ public class ScreenshotBackupClient implements ClientModInitializer {
 
 		// this is the command, it does command stuff
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, commandBuildContext) -> {
-			dispatcher.register(ClientCommands.literal("screenshotbackup").executes(context -> {
+			dispatcher.register(ClientCommands.literal("SS-backup").executes(context -> {
 				Player player = context.getSource().getPlayer();
 				if (player != null) {
-					// this runs the backing up part
-					GetFilesCompress.run();
+					// this runs the backing up
+					GetFilesCompress.run(player);
+
 				}
 				return Command.SINGLE_SUCCESS;
 			}));
 		});
-
 	}
 }
